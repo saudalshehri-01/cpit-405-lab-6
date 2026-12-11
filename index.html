@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Likes and Comments</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Likes and Comments</h1>
+    <button id="like" type="button">Like (<span id="likes">0</span>)</button>
+    <button id="dislike" type="button">Dislike (<span id="dislikes">0</span>)</button>
+    <form id="comment-form">
+      <label for="comment">Comment</label>
+      <input id="comment" maxlength="250" required>
+      <button id="submit-comment">Post comment</button>
+    </form>
+    <h2>Comments</h2>
+    <ul id="comments"></ul>
+    <button id="reset" type="button">Reset vote and comment</button>
+  </main>
+</body>
+</html>
